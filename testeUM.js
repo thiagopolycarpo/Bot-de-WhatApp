@@ -146,7 +146,7 @@ client.on('message', async msg => {
     await delay(3000);
     chat.sendStateTyping(); // Simulando Digitação 
     await delay(3000); //Delay de 3000 milisegundos mais conhecido como 3 segundos
-    await client.sendMessage(msg.from, 'Chave Celular: 19992098873\nAndrea S Oliveira\nPor favor, enviar o comprovante para seu pedido ser liberado!');
+    await client.sendMessage(msg.from, 'Chave Celular: SUA_CHAVE_PIX\nNome do Titular\nPor favor, enviar o comprovante para seu pedido ser liberado!');
     await delay(3000);
     chat.sendStateTyping(); // Simulando Digitação 
     await delay(3000);

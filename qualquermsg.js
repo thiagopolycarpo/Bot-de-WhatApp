@@ -86,7 +86,7 @@ if (msg.body !== null && msg.body === '1'|| msg.body === 'Produtos' && msg.from.
     }
 
     if (msg.body !== null && msg.body === '3'|| msg.body === 'Produtos' && msg.from.endsWith('@c.us')) {
-      client.sendMessage(msg.from, '\nChave Celular: 19992098873\nAndrea S Oliveira\nPor favor, enviar o comprovante para seu pedido ser liberado!');
+      client.sendMessage(msg.from, '\nChave Celular: SUA_CHAVE_PIX\nNome do Titular\nPor favor, enviar o comprovante para seu pedido ser liberado!');
       chat = await msg.getChat();
 
     }
@@ -132,7 +132,7 @@ if (msg.body !== null && msg.body === '2'|| msg.body === 'Produtos' && msg.from.
   }
 
   if (msg.body !== null && msg.body === '3'|| msg.body === 'Produtos' && msg.from.endsWith('@c.us')) {
-    client.sendMessage(msg.from, '\nChave Celular: 19992098873\nAndrea S Oliveira\nPor favor, enviar o comprovante para seu pedido ser liberado!');
+    client.sendMessage(msg.from, '\nChave Celular: SUA_CHAVE_PIX\nNome do Titular\nPor favor, enviar o comprovante para seu pedido ser liberado!');
     chat = await msg.getChat();
 
   }

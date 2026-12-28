@@ -1,7 +1,7 @@
 // Invocamos o leitor de qr code
 const qrcode = require('qrcode-terminal');
 const { Client, Buttons, List, MessageMedia, LocalAuth } = require('whatsapp-web.js');
-const client = new Client({puppeteer: {executablePath: 'C:/Users/PC/AppData/Local/Google/Chrome/Application/chrome.exe',}});
+const client = new Client({puppeteer: {executablePath: 'C:/Users/SEU_USUARIO/AppData/Local/Google/Chrome/Application/chrome.exe',}});
 
  
 
@@ -104,7 +104,7 @@ client.on('message', async msg => {
     
         if ((msg.body === '19') && msg.from.endsWith('@c.us')) {
           const chat = await msg.getChat();
-          client.sendMessage(msg.from, '\nChave Celular: 19992098873\nAndrea S Oliveira\nPor favor, enviar o comprovante para seu pedido ser liberado!');
+          client.sendMessage(msg.from, '\nChave Celular: SUA_CHAVE_PIX\nNome do Titular\nPor favor, enviar o comprovante para seu pedido ser liberado!');
         }
         
         await delay(3000); //Delay de 3000 milisegundos mais conhecido como 3 segundos
